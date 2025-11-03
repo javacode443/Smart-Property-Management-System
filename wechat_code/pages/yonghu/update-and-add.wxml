@@ -1,0 +1,86 @@
+
+<view class="update-container">
+ <view class="content">
+     <view class="form-box">
+
+    <!-- 无   zhanghao 普  -->
+    <view class="item-box">
+        <view class="item-label">账号</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.zhanghao==true}}"  placeholder="账号" model:value="{{zhanghao}}" />
+    </view>
+
+
+    <!-- 无   xingming 普  -->
+    <view class="item-box">
+        <view class="item-label">姓名</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.xingming==true}}"  placeholder="姓名" model:value="{{xingming}}" />
+    </view>
+
+
+    <!-- 无   mima 普  -->
+    <view class="item-box">
+        <view class="item-label">密码</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.mima==true}}"  placeholder="密码" model:value="{{mima}}" />
+    </view>
+
+<view class="item-box"    bindtap="uploadtouxiang">
+    <view   class="item-label">头像</view>
+    <image  src="{{touxiangPath?touxiangPath:imgIcon}}" mode="aspectFill"  class="item-img"></image>
+</view>
+<view class="item-box">
+    <view class="item-label" >性别</view>
+    <picker   class="down-item-picker"     bindchange="xingbieChange" value="{{xingbieIndex}}"  range="{{xingbieList}}">
+                <view class="down-item-picker-text">
+                    {{xingbieIndex||xingbieIndex==0?xingbieList[xingbieIndex]:"请选择性别"}}
+                </view>
+    </picker>
+</view>
+
+    <!-- 无   shouji 普  -->
+    <view class="item-box">
+        <view class="item-label">手机</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.shouji==true}}"  placeholder="手机" model:value="{{shouji}}" />
+    </view>
+
+     </view>
+
+
+     <view class="btn-box">
+
+
+
+  <button     class="submit-btn" bindtap="submit">提交</button>
+     </view>
+
+
+    </view>
+
+</view>

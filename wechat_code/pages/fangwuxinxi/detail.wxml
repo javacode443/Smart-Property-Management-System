@@ -1,0 +1,100 @@
+<view class="detail-container">
+<view class="content"   bind:tap="authTap">
+
+
+
+
+
+
+
+
+<view class="detail-box">
+
+
+<view class="detail-item-box" >
+<view class="detail-item-label">房屋名称：</view>
+<view class="detail-item-text">{{detailList.fangwumingcheng}}</view>
+</view>
+<view class="detail-item-box" >
+<view class="detail-item-label">房屋面积：</view>
+<view class="detail-item-text">{{detailList.fangwumianji}}</view>
+</view>
+    <!-- ${column.loginUser}, fangwuchaoxiang,普-->
+<view class="detail-item-box" >
+<view class="detail-item-label">房屋朝向：</view>
+<view class="detail-item-text">{{detailList.fangwuchaoxiang}}</view>
+</view>
+
+
+<view class="detail-item-box" >
+<view class="detail-item-label">楼栋：</view>
+<view class="detail-item-text">{{detailList.loudong}}</view>
+</view>
+    <!-- ${column.loginUser}, danyuan,普-->
+<view class="detail-item-box" >
+<view class="detail-item-label">单元：</view>
+<view class="detail-item-text">{{detailList.danyuan}}</view>
+</view>
+
+
+    <!-- ${column.loginUser}, zhanghao,下2-->
+<view class="detail-item-box" >
+<view class="detail-item-label">账号：</view>
+<view class="detail-item-text">{{detailList.zhanghao}}</view>
+</view>
+
+
+    <!-- ${column.loginUser}, xingming,随-->
+<view class="detail-item-box" >
+<view class="detail-item-label">姓名：</view>
+<view class="detail-item-text">{{detailList.xingming}}</view>
+</view>
+
+
+    <!-- ${column.loginUser}, shouji,随-->
+<view class="detail-item-box" >
+<view class="detail-item-label">手机：</view>
+<view class="detail-item-text">{{detailList.shouji}}</view>
+</view>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</view>
+
+
+
+
+
+
+
+
+<view class="operate-box">
+<button  class="common-btn"  wx:if="{{zaixianbaoxiuShow}}"
+     data-info="zaixianbaoxiu,'','',''" bind:tap="onAcrossTap" >
+报修
+</button>
+    <button  class="common-btn"  wx:if="{{!zaixianbaoxiuShow}}"
+             data-info="zaixianbaoxiu,'','',''" bind:tap="onAcrossTap" >
+        报修
+    </button>
+
+
+    
+
+
+</view>
+
+</view>
+</view>

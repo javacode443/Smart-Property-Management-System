@@ -1,0 +1,106 @@
+<view class="detail-container">
+<view class="content"   bind:tap="authTap">
+
+
+
+
+
+
+
+
+
+
+<view class="detail-box">
+
+
+<view class="detail-item-box" >
+<view class="detail-item-label">缴费编号：</view>
+<view class="detail-item-text">{{detailList.jiaofeibianhao}}</view>
+</view>
+    <!-- ${column.loginUser}, zhanghao,下2-->
+<view class="detail-item-box" >
+<view class="detail-item-label">账号：</view>
+<view class="detail-item-text">{{detailList.zhanghao}}</view>
+</view>
+
+
+    <!-- ${column.loginUser}, xingming,随-->
+<view class="detail-item-box" >
+<view class="detail-item-label">姓名：</view>
+<view class="detail-item-text">{{detailList.xingming}}</view>
+</view>
+
+
+<view class="detail-item-box" >
+<view class="detail-item-label">缴费类型：</view>
+<view class="detail-item-text">{{detailList.jiaofeileixing}}</view>
+</view>
+    <!-- ${column.loginUser}, jiaofeijine,普-->
+<view class="detail-item-box" >
+<view class="detail-item-label">缴费金额：</view>
+<view class="detail-item-text">{{detailList.jiaofeijine}}</view>
+</view>
+
+
+    <!-- ${column.loginUser}, beizhu,普-->
+<view class="detail-item-box" >
+<view class="detail-item-label">备注：</view>
+<view class="detail-item-text">{{detailList.beizhu}}</view>
+</view>
+
+
+<view class="detail-item-box" >
+<view class="detail-item-label">发布时间：</view>
+<view class="detail-item-text">{{detailList.addtime}}</view>
+</view>
+    <!-- ${column.loginUser}, yuangongzhanghao,普-->
+<view class="detail-item-box" >
+<view class="detail-item-label">员工账号：</view>
+<view class="detail-item-text">{{detailList.yuangongzhanghao}}</view>
+</view>
+
+
+    <!-- ${column.loginUser}, yuangongxingming,普-->
+<view class="detail-item-box" >
+<view class="detail-item-label">员工姓名：</view>
+<view class="detail-item-text">{{detailList.yuangongxingming}}</view>
+</view>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</view>
+
+
+
+
+
+
+
+
+<view class="operate-box">
+<button class="pay" bind:tap="onPayTap" wx:if="{{detailList.ispay=='支付'}}">支付</button>
+<button class="pay" bind:tap="onPayTap" wx:if="{{detailList.ispay=='未支付'}}">支付</button>
+<button class="pay"  wx:if="{{detailList.ispay=='已支付'}}">已支付</button>
+
+
+
+
+    
+
+
+</view>
+
+</view>
+</view>

@@ -1,0 +1,108 @@
+
+<view class="update-container">
+ <view class="content">
+     <view class="form-box">
+
+    <!-- 无   fangwumingcheng 普  -->
+    <view class="item-box">
+        <view class="item-label">房屋名称</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.fangwumingcheng==true}}"  placeholder="房屋名称" model:value="{{fangwumingcheng}}" />
+    </view>
+
+
+    <!-- 无   fangwumianji 普  -->
+    <view class="item-box">
+        <view class="item-label">房屋面积</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.fangwumianji==true}}"  placeholder="房屋面积" model:value="{{fangwumianji}}" />
+    </view>
+
+
+    <!-- 无   fangwuchaoxiang 普  -->
+    <view class="item-box">
+        <view class="item-label">房屋朝向</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.fangwuchaoxiang==true}}"  placeholder="房屋朝向" model:value="{{fangwuchaoxiang}}" />
+    </view>
+
+
+    <!-- 无   loudong 普  -->
+    <view class="item-box">
+        <view class="item-label">楼栋</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.loudong==true}}"  placeholder="楼栋" model:value="{{loudong}}" />
+    </view>
+
+
+    <!-- 无   danyuan 普  -->
+    <view class="item-box">
+        <view class="item-label">单元</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.danyuan==true}}"  placeholder="单元" model:value="{{danyuan}}" />
+    </view>
+
+<view class="item-box">
+    <view class="item-label" >账号</view>
+    <picker   class="down-item-picker"     bindchange="zhanghaoChange" value="{{zhanghaoIndex}}"  range="{{zhanghaoList}}">
+                <view class="down-item-picker-text">
+                    {{zhanghaoIndex||zhanghaoIndex==0?zhanghaoList[zhanghaoIndex]:"请选择账号"}}
+                </view>
+    </picker>
+</view>
+    <view class="item-box">
+        <!-- 随 -->
+
+        <view class="item-label">姓名</view>
+        <input  class="item-input" type="text"   placeholder="姓名" model:value="{{xingming}}" />
+    </view>
+    <view class="item-box">
+        <!-- 随 -->
+
+        <view class="item-label">手机</view>
+        <input  class="item-input" type="text"   placeholder="手机" model:value="{{shouji}}" />
+    </view>
+     </view>
+
+
+     <view class="btn-box">
+
+
+
+  <button     class="submit-btn" bindtap="submit">提交</button>
+     </view>
+
+
+    </view>
+
+</view>

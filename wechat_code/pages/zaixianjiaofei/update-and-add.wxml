@@ -1,0 +1,117 @@
+
+<view class="update-container">
+ <view class="content">
+     <view class="form-box">
+
+    <!-- 无   jiaofeibianhao 普  -->
+    <view class="item-box">
+        <view class="item-label">缴费编号</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.jiaofeibianhao==true}}"  placeholder="缴费编号" model:value="{{jiaofeibianhao}}" />
+    </view>
+
+<view class="item-box">
+    <view class="item-label" >账号</view>
+    <picker   class="down-item-picker"     bindchange="zhanghaoChange" value="{{zhanghaoIndex}}"  range="{{zhanghaoList}}">
+                <view class="down-item-picker-text">
+                    {{zhanghaoIndex||zhanghaoIndex==0?zhanghaoList[zhanghaoIndex]:"请选择账号"}}
+                </view>
+    </picker>
+</view>
+    <view class="item-box">
+        <!-- 随 -->
+
+        <view class="item-label">姓名</view>
+        <input  class="item-input" type="text"   placeholder="姓名" model:value="{{xingming}}" />
+    </view>
+<view class="item-box">
+    <view class="item-label" >缴费类型</view>
+    <picker   class="down-item-picker"     bindchange="jiaofeileixingChange" value="{{jiaofeileixingIndex}}"  range="{{jiaofeileixingList}}">
+                <view class="down-item-picker-text">
+                    {{jiaofeileixingIndex||jiaofeileixingIndex==0?jiaofeileixingList[jiaofeileixingIndex]:"请选择缴费类型"}}
+                </view>
+    </picker>
+</view>
+
+    <!-- 无   jiaofeijine 普  -->
+    <view class="item-box">
+        <view class="item-label">缴费金额</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.jiaofeijine==true}}"  placeholder="缴费金额" model:value="{{jiaofeijine}}" />
+    </view>
+
+
+    <!-- 无   beizhu 普  -->
+    <view class="item-box">
+        <view class="item-label">备注</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.beizhu==true}}"  placeholder="备注" model:value="{{beizhu}}" />
+    </view>
+
+    <view class="item-box"  >
+        <view class="item-label">发布时间</view>
+        <view class="down-item-picker"  bindtap="onfabushijianTap">
+            <view class="down-item-picker-text">         {{fabushijian}}</view>
+        </view>
+    </view>
+    <com-date isShowPicker="{{showfabushijian}}" bind:dateHandler="fabushijianTap"></com-date>
+
+    <!-- 无   yuangongzhanghao 普  -->
+    <view class="item-box">
+        <view class="item-label">员工账号</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.yuangongzhanghao==true}}"  placeholder="员工账号" model:value="{{yuangongzhanghao}}" />
+    </view>
+
+
+    <!-- 无   yuangongxingming 普  -->
+    <view class="item-box">
+        <view class="item-label">员工姓名</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.yuangongxingming==true}}"  placeholder="员工姓名" model:value="{{yuangongxingming}}" />
+    </view>
+
+     </view>
+
+
+     <view class="btn-box">
+
+
+
+  <button     class="submit-btn" bindtap="submit">提交</button>
+     </view>
+
+
+    </view>
+
+</view>

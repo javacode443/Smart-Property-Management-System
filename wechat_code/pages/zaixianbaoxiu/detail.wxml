@@ -1,0 +1,114 @@
+<view class="detail-container">
+<view class="content"   bind:tap="authTap">
+
+
+
+
+
+
+
+
+
+
+
+
+<view class="detail-box">
+
+
+<view class="detail-item-box" >
+<view class="detail-item-label">房屋名称：</view>
+<view class="detail-item-text">{{detailList.fangwumingcheng}}</view>
+</view>
+<view class="detail-item-box" >
+<view class="detail-item-label">楼栋：</view>
+<view class="detail-item-text">{{detailList.loudong}}</view>
+</view>
+<view class="detail-item-box" >
+<view class="detail-item-label">单元：</view>
+<view class="detail-item-text">{{detailList.danyuan}}</view>
+</view>
+<view class="detail-item-box" >
+<view class="detail-item-label">报修时间：</view>
+<view class="detail-item-text">{{detailList.addtime}}</view>
+</view>
+    <!-- ${column.loginUser}, zhanghao,普-->
+<view class="detail-item-box" >
+<view class="detail-item-label">账号：</view>
+<view class="detail-item-text">{{detailList.zhanghao}}</view>
+</view>
+
+
+    <!-- ${column.loginUser}, xingming,普-->
+<view class="detail-item-box" >
+<view class="detail-item-label">姓名：</view>
+<view class="detail-item-text">{{detailList.xingming}}</view>
+</view>
+
+
+    <!-- ${column.loginUser}, weixiuzhuangtai,下-->
+<view class="detail-item-box" >
+<view class="detail-item-label">维修状态：</view>
+<view class="detail-item-text">{{detailList.weixiuzhuangtai}}</view>
+</view>
+
+
+    <!-- ${column.loginUser}, yuangongzhanghao,下2-->
+<view class="detail-item-box" >
+<view class="detail-item-label">员工账号：</view>
+<view class="detail-item-text">{{detailList.yuangongzhanghao}}</view>
+</view>
+
+
+    <!-- ${column.loginUser}, yuangongxingming,随-->
+<view class="detail-item-box" >
+<view class="detail-item-label">员工姓名：</view>
+<view class="detail-item-text">{{detailList.yuangongxingming}}</view>
+</view>
+
+
+
+
+
+
+<view class="detail-item-box">
+<view class="detail-item-label">报修内容</view>
+<view class="detail-item-text">{{detailList.baoxiuneirong}}</view>
+</view>
+<view  class="detail-item-box">
+<view class="detail-item-label">审核状态：</view>
+<view wx:if="{{detailList.sfsh=='是'}}" class="text" class="detail-item-text">通过</view>
+<view wx:if="{{detailList.sfsh=='否'}}" class="text" class="detail-item-text">不通过</view>
+<view wx:if="{{detailList.sfsh=='待审核'}}" class="text" class="detail-item-text">待审核</view>
+</view>
+<view class="detail-item-box">
+<view class="detail-item-label">回复内容</view>
+<view class="detail-item-text">{{detailList.shhf}}</view>
+</view>
+
+
+
+
+
+
+
+
+
+</view>
+
+
+
+
+
+
+
+
+<view class="operate-box">
+
+
+    
+
+
+</view>
+
+</view>
+</view>

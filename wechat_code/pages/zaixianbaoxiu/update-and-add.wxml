@@ -1,0 +1,123 @@
+
+<view class="update-container">
+ <view class="content">
+     <view class="form-box">
+
+    <!-- 无   fangwumingcheng 普  -->
+    <view class="item-box">
+        <view class="item-label">房屋名称</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.fangwumingcheng==true}}"  placeholder="房屋名称" model:value="{{fangwumingcheng}}" />
+    </view>
+
+
+    <!-- 无   loudong 普  -->
+    <view class="item-box">
+        <view class="item-label">楼栋</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.loudong==true}}"  placeholder="楼栋" model:value="{{loudong}}" />
+    </view>
+
+
+    <!-- 无   danyuan 普  -->
+    <view class="item-box">
+        <view class="item-label">单元</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.danyuan==true}}"  placeholder="单元" model:value="{{danyuan}}" />
+    </view>
+
+    <view class="item-box"  >
+        <view class="item-label">报修时间</view>
+        <view class="down-item-picker"  bindtap="onbaoxiushijianTap">
+            <view class="down-item-picker-text">         {{baoxiushijian}}</view>
+        </view>
+    </view>
+    <com-date isShowPicker="{{showbaoxiushijian}}" bind:dateHandler="baoxiushijianTap"></com-date>
+
+    <!-- 无   zhanghao 普  -->
+    <view class="item-box">
+        <view class="item-label">账号</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.zhanghao==true}}"  placeholder="账号" model:value="{{zhanghao}}" />
+    </view>
+
+
+    <!-- 无   xingming 普  -->
+    <view class="item-box">
+        <view class="item-label">姓名</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.xingming==true}}"  placeholder="姓名" model:value="{{xingming}}" />
+    </view>
+
+<view class="item-box">
+    <view class="item-label" >维修状态</view>
+    <picker   class="down-item-picker"     bindchange="weixiuzhuangtaiChange" value="{{weixiuzhuangtaiIndex}}"  range="{{weixiuzhuangtaiList}}">
+                <view class="down-item-picker-text">
+                    {{weixiuzhuangtaiIndex||weixiuzhuangtaiIndex==0?weixiuzhuangtaiList[weixiuzhuangtaiIndex]:"请选择维修状态"}}
+                </view>
+    </picker>
+</view>
+<view class="item-box">
+    <view class="item-label" >员工账号</view>
+    <picker   class="down-item-picker"   disabled="true"   bindchange="yuangongzhanghaoChange" value="{{yuangongzhanghaoIndex}}"  range="{{yuangongzhanghaoList}}">
+                <view class="down-item-picker-text">
+                    {{yuangongzhanghaoIndex||yuangongzhanghaoIndex==0?yuangongzhanghaoList[yuangongzhanghaoIndex]:"请选择员工账号"}}
+                </view>
+    </picker>
+</view>
+    <view class="item-box">
+        <!-- 随 -->
+
+        <view class="item-label">员工姓名</view>
+        <input  class="item-input" type="text"  disabled="true"  placeholder="员工姓名" model:value="{{yuangongxingming}}" />
+    </view>
+<view class="item-box"  >
+    <view class="item-label">报修内容</view>
+
+    <textarea model:value="{{baoxiuneirong}}" placeholder="报修内容"     data-info="{{baoxiuneirong}}" maxlength="300" id="baoxiuneirong"></textarea>
+</view>
+
+     </view>
+
+
+     <view class="btn-box">
+
+
+
+  <button     class="submit-btn" bindtap="submit">提交</button>
+     </view>
+
+
+    </view>
+
+</view>
